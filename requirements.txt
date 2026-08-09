@@ -1,0 +1,20 @@
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib>=3.8
+seaborn>=0.13
+joblib>=1.3
+evidently>=0.7.0
+
+# Tested with (exact versions used during development of this assignment):
+# pandas==3.0.2, numpy==2.4.4, scikit-learn==1.8.0, matplotlib==3.10.8,
+# seaborn==0.13.2, joblib==1.5.3, evidently==0.7.21
+#
+# NOTE: In Google Colab, pandas/numpy/scikit-learn/matplotlib/seaborn/joblib
+# come preinstalled. Only evidently needs an explicit install:
+#     !pip install evidently
+# Pinning exact versions is generally NOT recommended in Colab, since it can
+# conflict with the preinstalled environment -- the >= constraints above are
+# intentional for that reason. For a fully reproducible LOCAL environment
+# (outside Colab), you can pip install -r requirements.txt as-is, or swap in
+# the exact "tested with" versions above.

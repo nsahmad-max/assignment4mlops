@@ -1,0 +1,65 @@
+[
+  {
+    "scenario":"Scenario A",
+    "column":"medIncome",
+    "drift_score":3.3864,
+    "detected":true,
+    "signal_type":"input"
+  },
+  {
+    "scenario":"Scenario A",
+    "column":"prediction",
+    "drift_score":0.302,
+    "detected":true,
+    "signal_type":"output"
+  },
+  {
+    "scenario":"Scenario A+B",
+    "column":"medIncome",
+    "drift_score":3.3864,
+    "detected":true,
+    "signal_type":"input"
+  },
+  {
+    "scenario":"Scenario A+B",
+    "column":"povertyPercent",
+    "drift_score":3.1786,
+    "detected":true,
+    "signal_type":"input"
+  },
+  {
+    "scenario":"Scenario A+B",
+    "column":"prediction",
+    "drift_score":0.4177,
+    "detected":true,
+    "signal_type":"output"
+  },
+  {
+    "scenario":"Scenario A+B+C",
+    "column":"medIncome",
+    "drift_score":3.3864,
+    "detected":true,
+    "signal_type":"input"
+  },
+  {
+    "scenario":"Scenario A+B+C",
+    "column":"povertyPercent",
+    "drift_score":3.1786,
+    "detected":true,
+    "signal_type":"input"
+  },
+  {
+    "scenario":"Scenario A+B+C",
+    "column":"AvgHouseholdSize",
+    "drift_score":7.8872,
+    "detected":true,
+    "signal_type":"input"
+  },
+  {
+    "scenario":"Scenario A+B+C",
+    "column":"prediction",
+    "drift_score":0.3242,
+    "detected":true,
+    "signal_type":"output"
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "Original": {
+    "rmse": 19.093,
+    "mae": 14.029,
+    "r2": 0.554,
+    "pred_mean": 179.586,
+    "pred_std": 21.727
+  },
+  "Scenario A": {
+    "rmse": 20.871,
+    "mae": 15.85,
+    "r2": 0.468,
+    "pred_mean": 185.155,
+    "pred_std": 22.479
+  },
+  "Scenario A+B": {
+    "rmse": 22.001,
+    "mae": 17.014,
+    "r2": 0.408,
+    "pred_mean": 187.658,
+    "pred_std": 22.671
+  },
+  "Scenario A+B+C": {
+    "rmse": 21.493,
+    "mae": 16.561,
+    "r2": 0.435,
+    "pred_mean": 185.631,
+    "pred_std": 22.092
+  }
+}

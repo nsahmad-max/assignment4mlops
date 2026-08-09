@@ -1,0 +1,10 @@
+scenario,column,drift_score,detected,signal_type
+Scenario A,medIncome,3.3864,True,input
+Scenario A,prediction,0.302,True,output
+Scenario A+B,medIncome,3.3864,True,input
+Scenario A+B,povertyPercent,3.1786,True,input
+Scenario A+B,prediction,0.4177,True,output
+Scenario A+B+C,medIncome,3.3864,True,input
+Scenario A+B+C,povertyPercent,3.1786,True,input
+Scenario A+B+C,AvgHouseholdSize,7.8872,True,input
+Scenario A+B+C,prediction,0.3242,True,output
